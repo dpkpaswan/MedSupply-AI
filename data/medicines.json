@@ -1,0 +1,82 @@
+[
+  {
+    "id": "MED-01",
+    "name": "Amoxicillin 500mg",
+    "alias": "Medicine X",
+    "category": "Antibiotic",
+    "unit": "packs",
+    "lead_time_days": 5
+  },
+  {
+    "id": "MED-02",
+    "name": "Ceftriaxone 1g IV",
+    "alias": "Medicine Y",
+    "category": "Antibiotic",
+    "unit": "vials",
+    "lead_time_days": 5
+  },
+  {
+    "id": "MED-03",
+    "name": "Insulin Glargine 100U",
+    "alias": "Long-Acting Insulin",
+    "category": "Endocrine",
+    "unit": "pens",
+    "lead_time_days": 6
+  },
+  {
+    "id": "MED-04",
+    "name": "Oxytocin 10 IU",
+    "alias": "Maternal Oxytocin",
+    "category": "Maternal Care",
+    "unit": "ampoules",
+    "lead_time_days": 4
+  },
+  {
+    "id": "MED-05",
+    "name": "Epinephrine 1mg/mL",
+    "alias": "Adrenaline",
+    "category": "Emergency",
+    "unit": "ampoules",
+    "lead_time_days": 3
+  },
+  {
+    "id": "MED-06",
+    "name": "Paracetamol 500mg",
+    "alias": "Acetaminophen",
+    "category": "Analgesic",
+    "unit": "strips",
+    "lead_time_days": 2
+  },
+  {
+    "id": "MED-07",
+    "name": "ORS Sachets",
+    "alias": "Oral Rehydration",
+    "category": "Rehydration",
+    "unit": "boxes",
+    "lead_time_days": 3
+  },
+  {
+    "id": "MED-08",
+    "name": "Salbutamol Inhaler",
+    "alias": "Albuterol MDI",
+    "category": "Respiratory",
+    "unit": "inhalers",
+    "lead_time_days": 6
+  },
+  {
+    "id": "MED-09",
+    "name": "Metformin 500mg",
+    "alias": "Glycemic Control",
+    "category": "Chronic Care",
+    "unit": "packs",
+    "lead_time_days": 4
+  },
+  {
+    "id": "MED-10",
+    "name": "Azithromycin 250mg",
+    "alias": "Macrolide Pack",
+    "category": "Antibiotic",
+    "unit": "packs",
+    "lead_time_days": 7
+  }
+]

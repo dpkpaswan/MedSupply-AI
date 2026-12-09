@@ -1,0 +1,82 @@
+[
+  {
+    "id": "FAC-A",
+    "short_name": "Facility A",
+    "name": "Facility A \u2014 Metro General Hospital",
+    "type": "Tertiary Acute Hospital",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "catchment": "High-volume urban ER & inpatient wards (~14,000 visits/mo)",
+    "distances_km": {
+      "FAC-A": 0.0,
+      "FAC-B": 12.7,
+      "FAC-C": 18.1,
+      "FAC-D": 12.4,
+      "FAC-E": 19.9
+    }
+  },
+  {
+    "id": "FAC-B",
+    "short_name": "Facility B",
+    "name": "Facility B \u2014 Eastside Regional Medical",
+    "type": "Regional Referral Center",
+    "lat": 28.635,
+    "lng": 77.31,
+    "catchment": "Regional specialty & surgical hub (~9,500 visits/mo)",
+    "distances_km": {
+      "FAC-A": 12.7,
+      "FAC-B": 0.0,
+      "FAC-C": 27.1,
+      "FAC-D": 19.9,
+      "FAC-E": 32.6
+    }
+  },
+  {
+    "id": "FAC-C",
+    "short_name": "Facility C",
+    "name": "Facility C \u2014 Northgate Community Clinic",
+    "type": "Community Outpatient Clinic",
+    "lat": 28.7041,
+    "lng": 77.1025,
+    "catchment": "Dense residential outpatient care (~6,200 visits/mo)",
+    "distances_km": {
+      "FAC-A": 18.1,
+      "FAC-B": 27.1,
+      "FAC-C": 0.0,
+      "FAC-D": 28.0,
+      "FAC-E": 18.1
+    }
+  },
+  {
+    "id": "FAC-D",
+    "short_name": "Facility D",
+    "name": "Facility D \u2014 Southview District Hospital",
+    "type": "District Hospital",
+    "lat": 28.5245,
+    "lng": 77.2066,
+    "catchment": "District maternal & trauma wards (~8,000 visits/mo)",
+    "distances_km": {
+      "FAC-A": 12.4,
+      "FAC-B": 19.9,
+      "FAC-C": 28.0,
+      "FAC-D": 0.0,
+      "FAC-E": 20.7
+    }
+  },
+  {
+    "id": "FAC-E",
+    "short_name": "Facility E",
+    "name": "Facility E \u2014 Westpark Rural Health Center",
+    "type": "Rural Primary Health Hub",
+    "lat": 28.582,
+    "lng": 77.05,
+    "catchment": "Peri-urban & rural catchment (~4,800 visits/mo)",
+    "distances_km": {
+      "FAC-A": 19.9,
+      "FAC-B": 32.6,
+      "FAC-C": 18.1,
+      "FAC-D": 20.7,
+      "FAC-E": 0.0
+    }
+  }
+]
